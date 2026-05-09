@@ -1,0 +1,80 @@
+# =====================
+# Python basics
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# =====================
+# Virtual environments
+# =====================
+venv/
+env/
+ENV/
+.venv/
+
+# =====================
+# Jupyter Notebook checkpoints
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# IDEs
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# ML / Data files (VERY IMPORTANT)
+# =====================
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+
+# Large datasets (common in ML projects)
+data/
+datasets/
+raw_data/
+processed_data/
+
+# =====================
+# Model artifacts
+# =====================
+models/
+model.pkl
+*.model
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+
+# =====================
+# TensorFlow / PyTorch checkpoints
+# =====================
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+
+# =====================
+# API keys / secrets
+# =====================
+.env
+*.env
+config.json
+credentials.json

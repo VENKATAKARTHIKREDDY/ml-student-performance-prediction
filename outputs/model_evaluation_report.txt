@@ -1,0 +1,50 @@
+
+============================================================
+STUDENT MARKS PREDICTOR - MODEL EVALUATION REPORT
+============================================================
+
+MODEL: Linear Regression
+Dataset: 100 students
+Features: 6
+
+============================================================
+TRAINING METRICS (n=80)
+============================================================
+MAE:  2.0107 marks
+RMSE: 2.6016 marks
+R²:   0.8564
+MAPE: 0.02%
+
+============================================================
+TEST METRICS (n=20)
+============================================================
+MAE:  1.9461 marks
+RMSE: 2.5504 marks
+R²:   0.9057
+MAPE: 0.02%
+
+============================================================
+INTERPRETATION
+============================================================
+R² Score Meaning:
+  The model explains 90.6% of variance in final marks.
+  
+RMSE Meaning:
+  On average, predictions are off by 2.55 marks.
+  
+MAE Meaning:
+  Typical absolute error is 1.95 marks.
+
+Overfitting Status: GOOD
+  R² difference: 0.0494
+
+============================================================
+TOP 3 IMPORTANT FEATURES
+============================================================
+1. hours_studied: 6.5371
+3. sleep_hours: 1.9669
+2. previous_score: 1.6861
+
+============================================================
+MODEL STATUS: READY FOR DEPLOYMENT ✓
+============================================================
